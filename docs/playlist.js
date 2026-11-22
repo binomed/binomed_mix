@@ -1,5 +1,10 @@
 var binomedPlayList = [
     {
+        title: '2026-11-22 - House Fresh Mix',
+        file: 'https://storage.googleapis.com/binomed-mix/2026-11-22-House-Fresh-Mix.mp3',
+        image: 'img/binomed_sun_flower.png',
+    },
+    {
         title: '2026-11-08 - House Beat Mix',
         file: 'https://storage.googleapis.com/binomed-mix/2026-11-08-House-Beat-Mix.mp3',
         image: 'img/binomed_sun_flower.png',
